@@ -3,9 +3,7 @@
 Thumbs.db
 .vscode/
 
-# secrets and local tooling, never published
+# secrets and local files
 .env*
 node_modules/
 *.log
-.impeccable/
-.playwright-mcp/

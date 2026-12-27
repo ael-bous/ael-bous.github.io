@@ -1,7 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://ael-bous.github.io/</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/en/"/></url>
-  <url><loc>https://ael-bous.github.io/en/</loc><lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/en/"/></url>
+<url>
+<loc>https://ael-bous.github.io/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/amiyas-website/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/amiyas-website/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/amiyas-website/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/amiyas-website/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/amiyas-website/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/amiyas-website/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/meta-ads/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/meta-ads/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/meta-ads/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/meta-ads/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/meta-ads/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/meta-ads/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/leads/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/leads/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/leads/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/leads/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/leads/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/leads/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/seo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/seo/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/seo/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/seo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/seo/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/seo/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/sistep/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/sistep/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/sistep/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/sistep/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/sistep/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/sistep/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/social/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/social/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/social/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/social/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/social/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/social/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/tca/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/tca/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/tca/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/tca/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/tca/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/tca/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/work/portfolio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/portfolio/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/portfolio/" />
+</url>
+<url>
+<loc>https://ael-bous.github.io/fr/work/portfolio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ael-bous.github.io/work/portfolio/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ael-bous.github.io/fr/work/portfolio/" />
+</url>
 </urlset>

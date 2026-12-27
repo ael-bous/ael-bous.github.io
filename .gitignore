@@ -1,11 +1,11 @@
-# local tooling and design-checker working files
-.taste-skill/
-.impeccable/
-.playwright-mcp/
-.vscode/
-shots/
-node_modules/
-__pycache__/
-*.log
+# operating system and editor files
 .DS_Store
 Thumbs.db
+.vscode/
+
+# secrets and local tooling, never published
+.env*
+node_modules/
+*.log
+.impeccable/
+.playwright-mcp/

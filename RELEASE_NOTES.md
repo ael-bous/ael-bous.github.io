@@ -12,7 +12,7 @@ First release of the new portfolio.
 
 ## Breaking changes
 - English moved from `/en/` to `/`; French moved from `/` to `/fr/`
-- The previous privacy pages were removed
+- The previous privacy pages were removed; old addresses (`/en/`, the privacy pages and the former CV link) now redirect or serve the current files
 
 ## Known limitation
 - On mobile, the home page's Lighthouse performance score is around 70 in local tests, mainly because of animation start-up work.

@@ -1,9 +1,22 @@
-# operating system and editor files
-.DS_Store
-Thumbs.db
-.vscode/
+# hidden files and folders: secrets, local settings, tool caches
+.*
+!.gitignore
+!.nojekyll
 
-# secrets and local files
-.env*
+# dependencies, temporary and working files
 node_modules/
+__pycache__/
+shots/
+tmp/
 *.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+Thumbs.db
+
+# keys and archives
+*.pem
+*.key
+*.zip

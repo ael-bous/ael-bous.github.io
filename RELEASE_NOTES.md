@@ -1,3 +1,10 @@
+# v1.0.1
+
+## Changes
+- Previous addresses work again: `/en/`, the former privacy pages and the former CV link
+- Refined wording in the portfolio case study and the CNC image caption
+- Stricter ignore rules in the repository
+
 # v1.0.0
 
 First release of the new portfolio.

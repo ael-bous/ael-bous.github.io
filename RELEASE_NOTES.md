@@ -1,0 +1,18 @@
+# v1.0.0
+
+First release of the new portfolio.
+
+## Highlights
+- Eight case studies covering web, advertising, lead management, SEO, industrial content and brand work
+- English and French versions
+- Light and dark themes
+- Desktop, tablet and mobile layouts
+- Interactive lead-workflow demonstration
+- Accessible animated headings and improved contrast
+
+## Breaking changes
+- English moved from `/en/` to `/`; French moved from `/` to `/fr/`
+- The previous privacy pages were removed
+
+## Known limitation
+- On mobile, the home page's Lighthouse performance score is around 70 in local tests, mainly because of animation start-up work.
